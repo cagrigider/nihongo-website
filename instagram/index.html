@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get NihonGo</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: #1d1d1f; background: #fff; }
+main { padding: 24px; width: 100%; max-width: 360px; }
+h1 { font-size: 2rem; margin: 0 0 8px; }
+p { line-height: 1.5; margin: 0 0 24px; }
+a.store { display: block; padding: 16px; margin: 12px 0; border-radius: 12px; background: #1d1d1f; color: #fff; text-decoration: none; font-weight: 600; }
+@media (prefers-color-scheme: dark) { body { background: #111; color: #f5f5f7; } a.store { background: #f5f5f7; color: #111; } }
+</style>
+</head>
+<body>
+<main>
+<h1>NihonGo</h1>
+<p>Learn Japanese from zero: hiragana, katakana, first kanji and everyday words.</p>
+<a class="store" id="ios" href="https://apps.apple.com/app/id6749929407">Get it for iPhone</a>
+<a class="store" id="android" href="https://play.google.com/store/apps/details?id=cagri.gider.nihongo&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dbio">Get it for Android</a>
+</main>
+<script>
+// Phones go straight to their store. Computers, and apps that block this, use the buttons.
+var ua = navigator.userAgent;
+var id = /android/i.test(ua) ? "android"
+  : /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "ios" : "";
+if (id) location.replace(document.getElementById(id).href);
+</script>
+</body>
+</html>

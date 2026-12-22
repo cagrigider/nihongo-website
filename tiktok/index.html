@@ -4,22 +4,45 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Get NihonGo</title>
+<title>NihonGo: start reading Japanese</title>
+<link rel="icon" href="../assets/icon.webp">
 <style>
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: #1d1d1f; background: #fff; }
-main { padding: 24px; width: 100%; max-width: 360px; }
-h1 { font-size: 2rem; margin: 0 0 8px; }
-p { line-height: 1.5; margin: 0 0 24px; }
-a.store { display: block; padding: 16px; margin: 12px 0; border-radius: 12px; background: #1d1d1f; color: #fff; text-decoration: none; font-weight: 600; }
-@media (prefers-color-scheme: dark) { body { background: #111; color: #f5f5f7; } a.store { background: #f5f5f7; color: #111; } }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #fff; background: #6d3aa8; }
+main { max-width: 1160px; min-height: 100vh; margin: 0 auto; padding: 40px 24px; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+.intro { text-align: center; }
+.icon { width: 88px; height: 88px; border-radius: 20px; display: block; margin: 0 auto 20px; }
+h1 { font-size: 2.5rem; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; text-wrap: balance; }
+p { font-size: 1.125rem; line-height: 1.5; margin: 0 auto 28px; max-width: 26em; }
+.store { display: block; max-width: 340px; margin: 12px auto 0; padding: 17px 24px; border-radius: 14px; background: #fff; color: #1d1d1f; text-align: center; text-decoration: none; font-size: 1.0625rem; font-weight: 600; }
+.store:hover { background: #efe6fa; }
+.store:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.shots { display: flex; gap: 14px; overflow-x: auto; margin: 0 -24px; padding: 0 24px 8px; scroll-snap-type: x proximity; }
+.shots img { flex: 0 0 auto; width: 210px; height: auto; border-radius: 22px; scroll-snap-align: center; box-shadow: 0 0 0 1px rgba(255,255,255,.22); }
+@media (min-width: 900px) {
+  main { flex-direction: row; align-items: center; gap: 64px; }
+  .intro { flex: 0 0 340px; text-align: left; }
+  .icon { margin-left: 0; }
+  h1 { font-size: 3.25rem; }
+  .shots { flex: 1 1 0; min-width: 0; overflow: visible; margin: 0; padding: 0; }
+  .shots img { flex: 1 1 0; width: 0; min-width: 0; }
+}
 </style>
 </head>
 <body>
 <main>
-<h1>NihonGo</h1>
-<p>Learn Japanese from zero: hiragana, katakana, first kanji and everyday words.</p>
+<div class="intro">
+<img class="icon" src="../assets/icon.webp" width="88" height="88" alt="">
+<h1>Start reading Japanese</h1>
+<p>NihonGo teaches you hiragana, katakana, first kanji and everyday words, a few minutes a day.</p>
 <a class="store" id="ios" href="https://apps.apple.com/app/id6749929407?pt=128057689&amp;ct=tiktok&amp;mt=8">Get it for iPhone</a>
 <a class="store" id="android" href="https://play.google.com/store/apps/details?id=cagri.gider.nihongo&amp;referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dbio">Get it for Android</a>
+</div>
+<div class="shots">
+<img src="../assets/kana.webp" width="600" height="1304" alt="Kana practice: choose the sound of the letter あ">
+<img src="../assets/words.webp" width="600" height="1304" alt="Word practice: 本, hon, book">
+<img src="../assets/conversation.webp" width="600" height="1304" alt="Conversation practice: ordering food">
+</div>
 </main>
 <script>
 // Phones go straight to their store. Computers, and apps that block this, use the buttons.
